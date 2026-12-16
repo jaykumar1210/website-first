@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio | Projects</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../styles.css">
     <style>
         .projects {
             padding: 100px 0;
@@ -50,10 +50,10 @@
             <h1>Portfolio</h1>
             <nav>
                 <ul>
-                    <li><a href="index.php">Home</a></li>
-                    <li><a href="about.php">About</a></li>
-                    <li><a href="projects.php" class="active">Projects</a></li>
-                    <li><a href="contact.php">Contact</a></li>
+                    <li><a href="../index.php">Home</a></li>
+                    <li><a href="../about/about.php">About</a></li>
+                    <li><a href="../projects/projects.php" class="active">Projects</a></li>
+                    <li><a href="../contact/contact.php">Contact</a></li>
                 </ul>
             </nav>
         </div>
