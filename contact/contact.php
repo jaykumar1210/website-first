@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio | Contact</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../styles.css">
     <style>
         .contact {
             background-color: #f8f9fa;
@@ -65,10 +65,10 @@
             <h1>Portfolio</h1>
             <nav>
                 <ul>
-                    <li><a href="index.php">Home</a></li>
-                    <li><a href="about.php">About</a></li>
-                    <li><a href="projects.php">Projects</a></li>
-                    <li><a href="contact.php" class="active">Contact</a></li>
+                    <li><a href="../index.php">Home</a></li>
+                    <li><a href="../about/about.php">About</a></li>
+                    <li><a href="../projects/projects.php">Projects</a></li>
+                    <li><a href="../contact/contact.php" class="active">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -78,7 +78,7 @@
         <div class="container">
             <h2>Contact Me</h2>
             <div class="contact-form">
-                <form>
+                <form method="post" onsubmit="return false;">
                     <div class="form-group">
                         <label for="name">Name</label>
                         <input type="text" id="name" name="name">
@@ -91,7 +91,8 @@
                         <label for="message">Message</label>
                         <textarea id="message" name="message"></textarea>
                     </div>
-                    <button type="submit" class="submit-btn">Submit</button>
+                    <p>Contact form delivery is not configured on this demo.</p>
+                    <button type="submit" class="submit-btn" disabled>Submit</button>
                 </form>
             </div>
         </div>
